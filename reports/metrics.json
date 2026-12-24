@@ -1,0 +1,146 @@
+{
+  "cv_folds": 5,
+  "tasks": {
+    "tipping": {
+      "title": "Restaurant Tipping Classification",
+      "task_type": "classification",
+      "source_file": "restaurant_tipping.csv",
+      "shape": [
+        244,
+        7
+      ],
+      "target": "high_tip",
+      "missing_values": 0,
+      "best_model": "LogisticRegression",
+      "models": [
+        {
+          "task": "tipping",
+          "task_type": "classification",
+          "model": "LogisticRegression",
+          "accuracy": 0.6735,
+          "f1": 0.6364,
+          "roc_auc": 0.7189,
+          "cv_score_mean": 0.3748,
+          "cv_score_std": 0.0836,
+          "cv_metric": "f1"
+        },
+        {
+          "task": "tipping",
+          "task_type": "classification",
+          "model": "RandomForest",
+          "accuracy": 0.5918,
+          "f1": 0.5,
+          "roc_auc": 0.5816,
+          "cv_score_mean": 0.4302,
+          "cv_score_std": 0.074,
+          "cv_metric": "f1"
+        },
+        {
+          "task": "tipping",
+          "task_type": "classification",
+          "model": "GradientBoosting",
+          "accuracy": 0.5714,
+          "f1": 0.5532,
+          "roc_auc": 0.5859,
+          "cv_score_mean": 0.4595,
+          "cv_score_std": 0.0588,
+          "cv_metric": "f1"
+        }
+      ]
+    },
+    "investment": {
+      "title": "Firm Investment Regression",
+      "task_type": "regression",
+      "source_file": "firm_investment.csv",
+      "shape": [
+        220,
+        3
+      ],
+      "target": "invest",
+      "missing_values": 0,
+      "best_model": "RandomForestRegressor",
+      "models": [
+        {
+          "task": "investment",
+          "task_type": "regression",
+          "model": "LinearRegression",
+          "mae": 41.89,
+          "rmse": 64.082,
+          "r2": 0.9306,
+          "cv_score_mean": 0.7221,
+          "cv_score_std": 0.0729,
+          "cv_metric": "r2"
+        },
+        {
+          "task": "investment",
+          "task_type": "regression",
+          "model": "RandomForestRegressor",
+          "mae": 29.77,
+          "rmse": 55.602,
+          "r2": 0.9478,
+          "cv_score_mean": 0.5698,
+          "cv_score_std": 0.185,
+          "cv_metric": "r2"
+        },
+        {
+          "task": "investment",
+          "task_type": "regression",
+          "model": "GradientBoostingRegressor",
+          "mae": 34.616,
+          "rmse": 63.618,
+          "r2": 0.9316,
+          "cv_score_mean": 0.4998,
+          "cv_score_std": 0.2743,
+          "cv_metric": "r2"
+        }
+      ]
+    },
+    "school": {
+      "title": "School Achievement Classification",
+      "task_type": "classification",
+      "source_file": "school_achievement.csv",
+      "shape": [
+        303,
+        9
+      ],
+      "target": "high_achievement",
+      "missing_values": 0,
+      "best_model": "RandomForest",
+      "models": [
+        {
+          "task": "school",
+          "task_type": "classification",
+          "model": "LogisticRegression",
+          "accuracy": 0.8852,
+          "f1": 0.8679,
+          "roc_auc": 0.9567,
+          "cv_score_mean": 0.7689,
+          "cv_score_std": 0.044,
+          "cv_metric": "f1"
+        },
+        {
+          "task": "school",
+          "task_type": "classification",
+          "model": "RandomForest",
+          "accuracy": 0.8852,
+          "f1": 0.8679,
+          "roc_auc": 0.9156,
+          "cv_score_mean": 0.7906,
+          "cv_score_std": 0.0448,
+          "cv_metric": "f1"
+        },
+        {
+          "task": "school",
+          "task_type": "classification",
+          "model": "GradientBoosting",
+          "accuracy": 0.8689,
+          "f1": 0.8462,
+          "roc_auc": 0.9167,
+          "cv_score_mean": 0.792,
+          "cv_score_std": 0.0353,
+          "cv_metric": "f1"
+        }
+      ]
+    }
+  }
+}

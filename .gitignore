@@ -2,21 +2,29 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+dist/
+build/
 .venv/
 venv/
 env/
 .env
+
+# Testing / tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Saved model artifacts (regenerate via CLI --save-models)
+models/*.joblib
 
 # IDEs / OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Jupyter
 .ipynb_checkpoints/
 
-# Local datasets & reports (not tracked)
-*.csv
+# Local reports / raw exports
 *.pdf
 *.docx

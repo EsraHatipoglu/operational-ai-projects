@@ -1,0 +1,10 @@
+task,task_type,model,accuracy,f1,roc_auc,cv_score_mean,cv_score_std,cv_metric,mae,rmse,r2
+tipping,classification,LogisticRegression,0.6735,0.6364,0.7189,0.3748,0.0836,f1,,,
+tipping,classification,RandomForest,0.5918,0.5,0.5816,0.4302,0.074,f1,,,
+tipping,classification,GradientBoosting,0.5714,0.5532,0.5859,0.4595,0.0588,f1,,,
+investment,regression,LinearRegression,,,,0.7221,0.0729,r2,41.89,64.082,0.9306
+investment,regression,RandomForestRegressor,,,,0.5698,0.185,r2,29.77,55.602,0.9478
+investment,regression,GradientBoostingRegressor,,,,0.4998,0.2743,r2,34.616,63.618,0.9316
+school,classification,LogisticRegression,0.8852,0.8679,0.9567,0.7689,0.044,f1,,,
+school,classification,RandomForest,0.8852,0.8679,0.9156,0.7906,0.0448,f1,,,
+school,classification,GradientBoosting,0.8689,0.8462,0.9167,0.792,0.0353,f1,,,
